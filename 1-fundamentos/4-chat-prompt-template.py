@@ -16,7 +16,7 @@ messages = chat_prompt.format_messages(
 for msg in messages:
     print(f"{msg.type}: {msg.content}")
 
-#O Modelo vai pegar a question e o estilo e vai gerar uma resposta de acordo com o prompt
+#O Modelo vai pegar a question e o style e vai gerar uma resposta de acordo com o prompt
 model = ChatOpenAI(model_name="gpt-4", temperature=0.9)
 response = model.invoke(messages)
 print(response.content)
